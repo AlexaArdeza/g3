@@ -1,6 +1,10 @@
-﻿namespace g3.Views.Movies
-{
-    public class Details
-    {
-    }
-}
+﻿@model g3.Models.Movie
+
+<div style="max-width:600px;margin:auto;padding:20px;border:2px solid red;border-radius:10px;box-shadow:0px 0px 20px red;background:black;color:white;">
+    <h2 style="color:red;">@Model.Title</h2>
+    <p><b>Genre:</b> @Model.Genre</p>
+    <p><b>Release Year:</b> @Model.ReleaseYear</p>
+    <p><b>Rating:</b> ⭐ @Model.Rating</p>
+    <p><b>Cast:</b> @Model.Cast</p>
+    <p><b>Synopsis:</b> @Model.Synopsis</p>
+</div>
