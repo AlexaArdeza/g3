@@ -1,0 +1,15 @@
+﻿@model IEnumerable<g3.Models.Movie>
+
+<div class="movie-list" style="display:flex;gap:20px;flex-wrap:wrap;">
+    @foreach (var movie in Model)
+    {
+        <div class="movie-card" style="border:2px solid red;padding:15px;width:220px;border-radius:10px;text-align:center;box-shadow:0px 0px 15px red;">
+            <a href="@Url.Action("Details", "Movies", new { id = movie.Id })" target="_blank" style="text-decoration:none; color:inherit;">
+                <h3 style="color:red;">@movie.Title</h3>
+                <p><b>Genre:</b> @movie.Genre</p>
+                <p><b>Release Year:</b> @movie.ReleaseYear</p>
+                <p><b>Rating:</b> ⭐ @movie.Rating</p>
+            </a>
+        </div>
+    }
+</div>
